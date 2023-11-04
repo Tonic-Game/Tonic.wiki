@@ -44,3 +44,4 @@
 * Visuals
   * Gameplay
     * Visual Indicator of Pulse*
+![Input Scheme](https://files.catbox.moe/4eepp0.png)
