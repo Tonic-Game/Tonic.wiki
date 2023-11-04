@@ -1,0 +1,81 @@
+# Milestones
+
+## Prototype
+* Play space
+  * Top-down camera (XY Plane)
+* Pawn w/ input
+  * Initial Position
+  * "Input" Position
+* Adversary
+  * Movement towards Pawn
+* Pawn <-> Adversary Interaction
+  * State change
+* UI
+  * Show some message on state change
+
+## Refine I - Synchronization System
+* Metronome Track @ fixed BPM
+* Adversary Movement towards play space origin
+* Adversary Intersects PoI on Beat
+* Adversary Leaves PoI on Beat
+* Multiple (2?) adversaries
+* Consider future iterations of game systems while implementing
+
+## Refine II - Basic UI Elements
+* Scoring System - Basic
+  * Positive Factors
+    * Successfully avoiding adversaries
+    * Collecting reward elements
+  * Negative Factor
+    * Failing to avoid adversaries
+  * Reward System - Basic
+    * Similar to adversaries; moves towards success input
+    * Positively impacts score
+  * Synchronization System <-> UI Interaction
+    * Pulse circle to BPM of track / other visual indicators
+    * Display counter for current beat
+
+## Refine III - Expanding Playfield
+* WASD + Neutral
+* Full Top -> Bottom & Right -> Left Adversary Movement
+* Full Top -> Bottom & Right -> Left Incentive Movement
+
+## Keystone I - Player Driven Audio
+* Player movement tones
+* Collection sound
+* Collision sound
+
+## Refine IV - Level Design
+* Reevaluate Difficulty
+  * Potentially adding reverse lanes of movement for adversaries & incentives
+* Mapping Level
+* Basic Audio Track to Replace Metronome
+
+## Keystone II - Menuing + Menu Audio
+* Start Menu
+* Pause Menu
+* Result Screen
+* Tutorial
+* Audio for Interactions
+
+## MVP + Reassessment
+* Compare current project status to projected MVP
+* Potential for additions to current implementation
+
+## Polish
+
+## Stretch
+* Expand Backing Track
+  * Not exclusively rhythmic
+  * Adjust movement sounds to match chord progression of new track
+* Settings Menu
+  * Music Volume
+  * SFX Volume
+* Realtime Tutorial via Gameplay
+* Visual Refinement / Fidelity
+  * Has a ton of potential
+  * Could help with the sell
+* Replay System
+* Main Menu Music / Ambience
+  * Royalty Free Music / Non-original
+* Second Track
