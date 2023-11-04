@@ -45,4 +45,4 @@
   * Gameplay
     * Visual Indicator of Pulse*
 
-![Input Scheme](https://files.catbox.moe/4eepp0.png)
+![Screenshot 2023-11-04 004221](https://github.com/Tonic-Game/Tonic/assets/16087507/c781c3b5-0729-4e3e-96bc-8f51dc501c78)
