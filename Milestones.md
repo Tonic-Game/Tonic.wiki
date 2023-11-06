@@ -12,6 +12,9 @@
   * State change
 * UI
   * Show some message on state change
+  * NOTES:
+    * Opportunity to stub for Refine II
+    * Create new level to block out the UI
 
 ## Refine I - Synchronization System
 * Metronome Track @ fixed BPM
